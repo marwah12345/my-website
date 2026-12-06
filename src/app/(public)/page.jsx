@@ -5,7 +5,8 @@ import AutoSlideshow from "@/components/AutoSlideshow";
 import "./home.css";
 
 export default async function Home() {
-  const education = await db.education.findMany({ orderBy: { yearStart: 'desc' } });
+  const allEducation = await db.education.findMany({ orderBy: { yearStart: 'desc' } });
+  const education = allEducation.filter(ed => !ed.description?.startsWith('[HIDDEN]'));
   
   // Fetch latest 2 of everything for highlighting
   const industryExperiences = await db.experience.findMany({ take: 2, where: { type: 'work' }, orderBy: { id: 'desc' } }); 
@@ -22,7 +23,7 @@ export default async function Home() {
         <div className="container">
           <div className="hero-content">
             <h1 className="hero-title">Dr. Marwah Al-Helali</h1>
-            <h2 className="hero-subtitle">PhD Researcher in AI & Deep Learning</h2>
+            <h2 className="hero-subtitle">AI Researcher & Deep Learning Expert</h2>
             <div className="social-links mt-6">
 
               {/* Email */}
@@ -132,7 +133,7 @@ export default async function Home() {
               textAlign: 'left'
             }}>
               <p style={{margin: 0, paddingLeft: '0.75rem', borderLeft: '3px solid var(--accent)'}}>
-                PhD Researcher in Artificial Intelligence and Deep Learning, working on computer vision, multimodal learning and models that generalize to new environments. I hold a First-Class Honours degree in Computer Science (CGPA 3.73/4) and have published in machine learning and AI. My work focuses on building practical AI systems that perform reliably in the real world.
+                AI Researcher and Deep Learning Expert, working on computer vision, multimodal learning and models that generalize to new environments. I hold a First-Class Honours degree in Computer Science (CGPA 3.73/4) and have published in machine learning and AI. My work focuses on building practical AI systems that perform reliably in the real world.
               </p>
             </div>
           </div>

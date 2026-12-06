@@ -17,14 +17,13 @@ export const metadata = {
     default: "Dr. Marwah Al-Helali | AI Researcher & Deep Learning Expert",
     template: "%s | Dr. Marwah Al-Helali"
   },
-  description: "Dr. Marwah Al-Helali - PhD Researcher in Artificial Intelligence and Deep Learning. Specializing in machine learning, predictive modeling, and intelligent systems. Published researcher in AI and medical imaging.",
+  description: "Dr. Marwah Al-Helali - AI Researcher and Deep Learning Expert. Specializing in machine learning, predictive modeling, and intelligent systems. Published researcher in AI and medical imaging.",
   keywords: [
     "Marwah Al-Helali",
     "Dr. Marwah Al-Helali",
     "AI Researcher",
     "Deep Learning",
     "Machine Learning",
-    "PhD Researcher",
     "Artificial Intelligence",
     "Medical Imaging",
     "Computer Science",
@@ -52,7 +51,7 @@ export const metadata = {
     url: 'https://www.marwahalhelali.online',
     siteName: 'Dr. Marwah Al-Helali Portfolio',
     title: 'Dr. Marwah Al-Helali | AI Researcher & Deep Learning Expert',
-    description: 'PhD Researcher in Artificial Intelligence and Deep Learning, specializing in machine learning and intelligent systems.',
+    description: 'AI Researcher and Deep Learning Expert, specializing in machine learning and intelligent systems.',
     images: [
       {
         url: 'https://www.marwahalhelali.online/uploads/profile.jpeg',
@@ -65,7 +64,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dr. Marwah Al-Helali | AI Researcher',
-    description: 'PhD Researcher in AI and Deep Learning',
+    description: 'AI Researcher & Deep Learning Expert',
     images: ['https://www.marwahalhelali.online/uploads/profile.jpeg'],
   },
   verification: {
@@ -78,8 +77,8 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Dr. Marwah Al-Helali",
-    "jobTitle": "PhD Researcher",
-    "description": "PhD Researcher in Artificial Intelligence and Deep Learning",
+    "jobTitle": "AI Researcher",
+    "description": "AI Researcher and Deep Learning Expert",
     "url": "https://www.marwahalhelali.online",
     "image": "https://www.marwahalhelali.online/uploads/profile.jpeg",
     "sameAs": [
